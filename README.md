@@ -39,6 +39,7 @@ Curated list of **free unblocked game websites**. Download a ready-to-use **HTML
 | Hooda Math | [hoodamath.com](https://www.hoodamath.com) | Math-based games | Educational | Great for classrooms |
 | Unblocked Games 66 | [sites.google.com/site/unblockedgames66](https://sites.google.com/site/unblockedgames66) | Wide variety of unblocked games | Arcade / Strategy | Updated frequently |
 | Google Sites – Unblocked | [sites.google.com/view/unblockedgames](https://sites.google.com/view/unblockedgames) | Simple HTML-based games | Casual / Arcade | Minimal ads |
+| Ink | [inkbrowser.dpdns.org](https://www.inkbrowser.dpdns.org) | 464 games, each opening straight from the shelf | Arcade / Action / Puzzle | No sign-in, no ad panel over the game |
 
 [⬇️ Download Full List Here](releases/unblocked-games.zip) – visible **again at the end of the list** for convenience.
 
