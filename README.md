@@ -39,6 +39,7 @@ Curated list of **free unblocked game websites**. Download a ready-to-use **HTML
 | Hooda Math | [hoodamath.com](https://www.hoodamath.com) | Math-based games | Educational | Great for classrooms |
 | Unblocked Games 66 | [sites.google.com/site/unblockedgames66](https://sites.google.com/site/unblockedgames66) | Wide variety of unblocked games | Arcade / Strategy | Updated frequently |
 | Google Sites – Unblocked | [sites.google.com/view/unblockedgames](https://sites.google.com/view/unblockedgames) | Simple HTML-based games | Casual / Arcade | Minimal ads |
+| monkey3three | [monkey3three.com](https://monkey3three.com) | 460+ unblocked HTML5/browser games, no login required | Arcade / Casual | Mirrors: [mathnotes.us.to](https://mathnotes.us.to), [learnmaths.chickenkiller.com](https://learnmaths.chickenkiller.com), [monk.root.sx](https://monk.root.sx) |
 
 [⬇️ Download Full List Here](releases/unblocked-games.zip) – visible **again at the end of the list** for convenience.
 
